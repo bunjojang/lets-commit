@@ -7,7 +7,7 @@
 
 ## 내려받기
 
-**[최신 버전 받기](https://github.com/bunjojang/ije-commit-hae/releases/latest)** → `Assets`에서 `ije-commit-hae-…-windows.zip`을 누르세요.
+**[최신 버전 받기](https://github.com/bunjojang/lets-commit/releases/latest)** → `Assets`에서 `ije-commit-hae-…-windows.zip`을 누르세요.
 (`Source code` 파일에는 게임이 들어 있지 않습니다.)
 
 ## 실행하기
